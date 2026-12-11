@@ -587,3 +587,4 @@ p.ft-s{white-space:normal}
 [data-left].ornament-md{background-position:0 0}
 /* no shine sweep on buttons */
 .cta::before{display:none}
+.ornament-hero{left:10px;top:-78px;width:80px;height:192px;background:url(../assets/40209079dfa841df.png) 0 0/191.79% 100% no-repeat;pointer-events:none;z-index:1}
