@@ -118,7 +118,7 @@ i{font-style:normal}
 .browser__url{background:#ffffff14;border-radius:999px;color:#ffffff99;font-weight:500;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .browser__shot{overflow:hidden}
 .browser__shot img{position:absolute;left:0;top:0}
-.browser__shot--scroll img{animation:pageScroll 16s var(--ease-io) 2.4s infinite alternate}
+.browser__shot--scroll img{animation:pageScroll 26s var(--ease-io) 2.4s infinite alternate}
 @keyframes pageScroll{0%,12%{transform:translateY(0)}88%,100%{transform:translateY(-54%)}}
 .browser__tag{background:#050d33d9;border-radius:999px;font-weight:600;color:#fff;white-space:nowrap}
 .hero__stat{display:flex;align-items:center;gap:22.08px;padding:22.08px 29.44px;background:#ffffff14;border-radius:22.08px 0 0 22.08px;overflow:hidden}
@@ -588,10 +588,6 @@ p.ft-s{white-space:normal}
 /* no shine sweep on buttons */
 .cta::before{display:none}
 .ornament-hero{left:10px;top:-78px;width:80px;height:192px;background:url(../assets/40209079dfa841df.png) 0 0/191.79% 100% no-repeat;pointer-events:none;z-index:1}
-/* hero case rotation: whole window swaps */
-[data-cases] .browser.case-anim{transition:opacity .5s var(--ease),scale .65s var(--ease),filter .5s var(--ease)!important}
-[data-cases] .browser.case-out{opacity:0!important;scale:.9;filter:blur(8px)}
-[data-cases] .browser.case-pre{opacity:0!important;scale:1.07;filter:blur(8px);transition:none!important}
 
 /* button hover: soft light that follows the cursor, no movement */
 .cta::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:0;opacity:0;
