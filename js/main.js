@@ -245,7 +245,7 @@
       if (!p.el.offsetParent && p.el.tagName !== 'IMG') return;
       const r = p.sec.getBoundingClientRect();
       if (r.bottom < -200 || r.top > vh + 200) return;
-      const d = ((r.top + r.height / 2) - vh / 2) / S * p.f;
+      const d = ((r.top + r.height / 2) - vh / 2) / S * p.f * 0.5;
       if (p.prop === 'translate') p.el.style.translate = `0 ${d.toFixed(1)}px`;
       else p.el.style.transform = `translate3d(0,${d.toFixed(1)}px,0)`;
     });
