@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Snowflake" opacity="0.16">
+<g id="Group">
+<path id="Vector" d="M9.5 9.5V1.1875M7.91667 1.97917L9.5 3.5625L11.0833 1.97917M7.52083 3.95833L9.5 5.9375L11.4792 3.95833" stroke-width="0.633333" stroke-linecap="round" stroke="white"/>
+</g>
+<g id="Group_2">
+<path id="Vector_2" d="M9.5 9.5L16.6988 5.34375M15.2216 4.36838L14.642 6.53125L16.8049 7.11079M13.3096 5.01516L12.5852 7.71875L15.2888 8.44317" stroke-width="0.633333" stroke-linecap="round" stroke="white"/>
+</g>
+<g id="Group_3">
+<path id="Vector_3" d="M9.5 9.5L16.6988 13.6562M16.8049 11.8892L14.642 12.4687L15.2216 14.6316M15.2888 10.5568L12.5852 11.2812L13.3096 13.9848" stroke-width="0.633333" stroke-linecap="round" stroke="white"/>
+</g>
+<g id="Group_4">
+<path id="Vector_4" d="M9.5 9.5L9.5 17.8125M11.0833 17.0208L9.5 15.4375L7.91667 17.0208M11.4792 15.0417L9.5 13.0625L7.52083 15.0417" stroke-width="0.633333" stroke-linecap="round" stroke="white"/>
+</g>
+<g id="Group_5">
+<path id="Vector_5" d="M9.5 9.5L2.30116 13.6563M3.77843 14.6316L4.35797 12.4688L2.1951 11.8892M5.69036 13.9848L6.41478 11.2813L3.71119 10.5568" stroke-width="0.633333" stroke-linecap="round" stroke="white"/>
+</g>
+<g id="Group_6">
+<path id="Vector_6" d="M9.5 9.5L2.30116 5.34375M2.1951 7.11079L4.35797 6.53125L3.77843 4.36838M3.71119 8.44318L6.41478 7.71875L5.69036 5.01516" stroke-width="0.633333" stroke-linecap="round" stroke="white"/>
+</g>
+<path id="Vector_7" d="M9.5 10.3708C9.98095 10.3708 10.3708 9.98095 10.3708 9.5C10.3708 9.01905 9.98095 8.62917 9.5 8.62917C9.01905 8.62917 8.62917 9.01905 8.62917 9.5C8.62917 9.98095 9.01905 10.3708 9.5 10.3708Z" fill="white"/>
+</g>
+</svg>

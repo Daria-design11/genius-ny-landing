@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="391.075" height="249.623" viewBox="0 0 391.075 249.623" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#208;&#155;&#208;&#181;&#208;&#189;&#208;&#180;&#208;&#184;&#208;&#189;&#208;&#179; &#194;&#183; &#208;&#191;&#209;&#128;&#208;&#184;&#208;&#178;&#208;&#184;&#208;&#180;" opacity="0.7">
+<g clip-path="url(#clip0_0_141)">
+<rect width="391.075" height="249.623" rx="13.3132" fill="url(#paint0_linear_0_141)"/>
+<rect id="Chrome" width="391.075" height="21.634" fill="white" fill-opacity="0.05"/>
+<circle id="Ellipse" cx="14.5614" cy="11.233" r="2.91226" fill="white" fill-opacity="0.14"/>
+<circle id="Ellipse_2" cx="24.5463" cy="11.233" r="2.91226" fill="white" fill-opacity="0.14"/>
+<circle id="Ellipse_3" cx="34.5312" cy="11.233" r="2.91226" fill="white" fill-opacity="0.14"/>
+<rect id="Rectangle" x="16.6416" y="38.2755" width="149.774" height="11.6491" rx="5.82453" fill="white" fill-opacity="0.07"/>
+<rect id="Rectangle_2" x="16.6416" y="58.2453" width="216.34" height="8.32076" rx="4.16038" fill="white" fill-opacity="0.07"/>
+<rect id="Rectangle_3" x="16.6416" y="73.2226" width="174.736" height="8.32076" rx="4.16038" fill="white" fill-opacity="0.07"/>
+</g>
+<rect x="0.416038" y="0.416038" width="390.243" height="248.791" rx="12.8972" stroke="white" stroke-opacity="0.08" stroke-width="0.832075"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_141" x1="195.538" y1="0" x2="195.538" y2="249.623" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A1240" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#0A1240" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_0_141">
+<rect width="391.075" height="249.623" rx="13.3132" fill="white"/>
+</clipPath>
+</defs>
+</svg>
