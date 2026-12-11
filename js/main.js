@@ -221,18 +221,12 @@
     q.setAttribute('aria-expanded', String(!open));
   }));
 
-  /* ---------- 12. Magnetic buttons ---------- */
-  if (matchMedia('(hover:hover)').matches && !reduce) {
-    $$('.magnetic, .cta').filter(b => !b.classList.contains('cta--hero')).forEach(b => {
-      b.addEventListener('pointermove', e => {
-        const r = b.getBoundingClientRect();
-        const dx = (e.clientX - r.left - r.width / 2) / S, dy = (e.clientY - r.top - r.height / 2) / S;
-        b.style.transition = 'transform .3s cubic-bezier(.22,1,.36,1), box-shadow .5s, filter .5s';
-        b.style.transform = `translate(${dx * .18}px, ${dy * .3}px)`;
-      });
-      b.addEventListener('pointerleave', () => { b.style.transition = 'transform .9s cubic-bezier(.22,1,.36,1), box-shadow .5s, filter .5s'; b.style.transform = ''; });
-    });
-  }
+  /* ---------- Button hover light: follows the cursor ---------- */
+  $$(".cta").forEach(b => b.addEventListener("pointermove", e => {
+    const r = b.getBoundingClientRect();
+    b.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100) + "%");
+    b.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100) + "%");
+  }));
 
   /* ---------- 13. Scroll-driven: parallax, steps line, progress ---------- */
   const par = $$('[data-parallax],[data-parallax-local]').map(el => ({
@@ -363,14 +357,19 @@
     const step = () => {
       if (document.hidden) return;
       k = (k + 1) % cases.length;
-      // front window (last in DOM) changes first, the ones behind follow
+      // front window (last in DOM) swaps first, the ones behind follow
       slots.slice().reverse().forEach((s, j) => {
         const c = cases[(slots.indexOf(s) + k) % cases.length];
         setTimeout(() => {
-          s.b.classList.add('case-out');
-          setTimeout(() => { show(s, c); s.b.classList.remove('case-out'); s.b.classList.add('case-in');
-            setTimeout(() => s.b.classList.remove('case-in'), 700); }, 450);
-        }, j * 140);
+          s.b.classList.add("case-anim", "case-out");
+          setTimeout(() => {
+            show(s, c);
+            s.b.classList.add("case-pre"); s.b.classList.remove("case-out");
+            void s.b.offsetWidth;
+            s.b.classList.remove("case-pre");
+            setTimeout(() => s.b.classList.remove("case-anim"), 750);
+          }, 520);
+        }, j * 180);
       });
     };
     if (!reduce) setInterval(step, 4500);

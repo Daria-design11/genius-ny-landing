@@ -588,10 +588,15 @@ p.ft-s{white-space:normal}
 /* no shine sweep on buttons */
 .cta::before{display:none}
 .ornament-hero{left:10px;top:-78px;width:80px;height:192px;background:url(../assets/40209079dfa841df.png) 0 0/191.79% 100% no-repeat;pointer-events:none;z-index:1}
-/* hero case rotation */
-.browser .browser__shot,.browser .browser__tag{transition:opacity .45s var(--ease),transform .45s var(--ease),filter .45s var(--ease)}
-.browser.case-out .browser__shot{opacity:0;transform:translateY(-14px);filter:blur(4px)}
-.browser.case-out .browser__tag{opacity:0;transform:translateY(-8px)}
-.browser.case-in .browser__shot{animation:caseIn .7s var(--ease)}
-.browser.case-in .browser__tag{animation:caseIn .7s var(--ease) .08s both}
-@keyframes caseIn{from{opacity:0;transform:translateY(16px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+/* hero case rotation: whole window swaps */
+[data-cases] .browser.case-anim{transition:opacity .5s var(--ease),scale .65s var(--ease),filter .5s var(--ease)!important}
+[data-cases] .browser.case-out{opacity:0!important;scale:.9;filter:blur(8px)}
+[data-cases] .browser.case-pre{opacity:0!important;scale:1.07;filter:blur(8px);transition:none!important}
+
+/* button hover: soft light that follows the cursor, no movement */
+.cta::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:0;opacity:0;
+  background:radial-gradient(160px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.32),rgba(255,255,255,.08) 45%,transparent 70%);
+  transition:opacity .45s var(--ease)}
+.cta:hover::after{opacity:1}
+.cta:hover{box-shadow:0 18px 38px -12px #ff180b99}
+.cta:active{scale:.98;transition:scale .15s}
