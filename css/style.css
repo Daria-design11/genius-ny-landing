@@ -607,3 +607,10 @@ p.ft-s{white-space:normal}
 @keyframes gift{from{translate:0 0;rotate:0deg}to{translate:0 -7px;rotate:3deg}}
 @keyframes live{50%{box-shadow:0 0 0 4px #ed0c061a}}
 .loaded [data-hero-stack]>*{transform:none}
+/* sliders clip only horizontally so card shadows are not cut */
+.slider{overflow:hidden;overflow:clip visible}
+/* quieter hovers on clickable items */
+.arrow:hover{transform:scale(1.03)}
+.chip:hover{transform:none;opacity:.85}
+.soc:hover{transform:none;opacity:.75}
+.plan__link:hover .plan__arr{transform:translateX(2px)}
