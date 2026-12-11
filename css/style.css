@@ -588,3 +588,10 @@ p.ft-s{white-space:normal}
 /* no shine sweep on buttons */
 .cta::before{display:none}
 .ornament-hero{left:10px;top:-78px;width:80px;height:192px;background:url(../assets/40209079dfa841df.png) 0 0/191.79% 100% no-repeat;pointer-events:none;z-index:1}
+/* hero case rotation */
+.browser .browser__shot,.browser .browser__tag{transition:opacity .45s var(--ease),transform .45s var(--ease),filter .45s var(--ease)}
+.browser.case-out .browser__shot{opacity:0;transform:translateY(-14px);filter:blur(4px)}
+.browser.case-out .browser__tag{opacity:0;transform:translateY(-8px)}
+.browser.case-in .browser__shot{animation:caseIn .7s var(--ease)}
+.browser.case-in .browser__tag{animation:caseIn .7s var(--ease) .08s both}
+@keyframes caseIn{from{opacity:0;transform:translateY(16px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
