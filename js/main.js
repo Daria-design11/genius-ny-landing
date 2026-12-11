@@ -284,7 +284,7 @@
   function resize() {
     dpr = Math.min(2, devicePixelRatio || 1); W = innerWidth; H = innerHeight;
     cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const n = Math.round(clamp(W * H / 11000, 40, 150));
+    const n = Math.round(clamp(W * H / 13000, 34, 128));
     while (flakes.length < n) flakes.push(mk(true));
     flakes.length = n;
     lights = lightSecs();

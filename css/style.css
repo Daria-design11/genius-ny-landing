@@ -43,11 +43,11 @@ i{font-style:normal}
 .eyebrow{display:flex;align-items:center;gap:8px;padding:7px 14px 7px 12px;background:#fff;border:1px solid #dce4f7;border-radius:999px}
 .eyebrow span{flex:1;font-weight:600;font-size:16px;line-height:1.16;text-align:center;color:#0b1033}
 
-.cta{position:relative;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;background:var(--cta);box-shadow:0 10px 22px -8px #ff180b45;overflow:hidden;white-space:nowrap;transition:box-shadow .5s var(--ease),filter .5s var(--ease);will-change:transform}
+.cta{position:relative;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;background:var(--cta);box-shadow:0 10px 22px -8px #ff180b45;overflow:hidden;white-space:nowrap;transition:box-shadow .5s var(--ease),scale .2s var(--ease)}
 .cta>*{position:relative;z-index:1}
 .cta::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.38) 50%,transparent 70%);transform:translateX(-120%);transition:transform .9s var(--ease)}
 .cta:hover::before{transform:translateX(120%)}
-.cta:hover{box-shadow:0 18px 36px -10px #ff180b80;filter:saturate(1.1)}
+.cta:hover{box-shadow:0 18px 36px -10px #ff180b80}
 .cta--hero{width:460px;height:80px;border-radius:22px;font-size:24px;padding:0 20px;background:linear-gradient(210deg,#ff3900 64.531%,#c51220 84.023%);box-shadow:0 12px 28px -10px #ed0c0659;overflow:visible}
 .cta--hero::before{border-radius:22px}
 .cta--hero{background-clip:padding-box}
@@ -581,7 +581,7 @@ p.ft-s{white-space:normal}
 /* hero CTA: shine stays inside the button, no movement */
 .cta--hero::before{transform:none;background-size:250% 100%;background-position:150% 0;background-repeat:no-repeat;transition:background-position 1s var(--ease)}
 .cta--hero:hover::before{transform:none;background-position:-50% 0}
-.cta--hero:hover{box-shadow:0 16px 34px -10px #ed0c0680;filter:none}
+.cta--hero:hover{box-shadow:0 16px 34px -10px #ed0c0680}
 /* ornaments as cropped backgrounds: always exactly one ball */
 .ornament-sm,.ornament-xs,.ornament-md,.ornament-faq{background:url(../assets/40209079dfa841df.png) 100% 0/191.79% 100% no-repeat}
 [data-left].ornament-md{background-position:0 0}
@@ -599,4 +599,9 @@ p.ft-s{white-space:normal}
   transition:opacity .45s var(--ease)}
 .cta:hover::after{opacity:1}
 .cta:hover{box-shadow:0 18px 38px -12px #ff180b99}
-.cta:active{scale:.98;transition:scale .15s}
+.cta:active{scale:.98}
+.ornament-hero{transform-origin:50% 0;animation:swing 5s var(--ease-io) infinite alternate}
+/* Telegram feed in the main window scrolls up, as in the design ("стрічка постів… летить угору") */
+.tg__shot--main img{animation:tgFeed 3.9s var(--ease-io) .3s infinite alternate}
+.tg__shot--main.swap img{animation:swapIn .9s var(--ease),tgFeed 3.9s var(--ease-io) .3s infinite alternate}
+@keyframes tgFeed{0%,8%{translate:0 0}92%,100%{translate:0 -23%}}
