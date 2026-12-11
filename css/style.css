@@ -582,3 +582,8 @@ p.ft-s{white-space:normal}
 .cta--hero::before{transform:none;background-size:250% 100%;background-position:150% 0;background-repeat:no-repeat;transition:background-position 1s var(--ease)}
 .cta--hero:hover::before{transform:none;background-position:-50% 0}
 .cta--hero:hover{box-shadow:0 16px 34px -10px #ed0c0680;filter:none}
+/* ornaments as cropped backgrounds: always exactly one ball */
+.ornament-sm,.ornament-xs,.ornament-md,.ornament-faq{background:url(../assets/40209079dfa841df.png) 100% 0/191.79% 100% no-repeat}
+[data-left].ornament-md{background-position:0 0}
+/* no shine sweep on buttons */
+.cta::before{display:none}
